@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "QRPSM: A quantum-assisted residual power series method for space-time fractional partial differential equations"
+authors:
+  - family-names: Jamil
+    given-names: Muhammad
+    affiliation: "Department of Computer Engineering, Kocaeli University"
+    orcid: "https://orcid.org/0000-0002-0934-1069"
+  - family-names: Demir
+    given-names: Ali
+    affiliation: "Department of Mathematics, Kocaeli University"
+    orcid: "https://orcid.org/0000-0003-3425-1812"
+license: MIT

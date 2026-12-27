@@ -1,0 +1,6 @@
+# Tested: Python 3.12, PennyLane 0.45.1 (CPU prototype and RTX 5000 server)
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.6
+pennylane==0.45.1
+sympy>=1.12

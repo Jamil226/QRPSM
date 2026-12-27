@@ -1,0 +1,357 @@
+{
+  "seed": 20261227,
+  "device": "lightning.gpu",
+  "scaling": [
+    {
+      "problem": "ex1_alpha0.5_beta1.5",
+      "n_coefficients": 4,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 0.0,
+      "abs_diff_resRMS": 0.0,
+      "abs_diff_errRMS": 1.3877787807814457e-16,
+      "cpu_vqc_wall_s": 10.155914783477783,
+      "gpu_vqc_wall_s": 6.47759222984314,
+      "speedup_x": 1.5678533663616732
+    },
+    {
+      "problem": "ex1_alpha0.5_beta1.5",
+      "n_coefficients": 6,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 4.440892098500626e-16,
+      "abs_diff_resRMS": 3.3306690738754696e-16,
+      "abs_diff_errRMS": 5.551115123125783e-17,
+      "cpu_vqc_wall_s": 21.22497797012329,
+      "gpu_vqc_wall_s": 12.934510707855225,
+      "speedup_x": 1.6409571610028668
+    },
+    {
+      "problem": "ex1_alpha0.5_beta1.5",
+      "n_coefficients": 8,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 1.1102230246251565e-16,
+      "abs_diff_resRMS": 1.1102230246251565e-16,
+      "abs_diff_errRMS": 1.6653345369377348e-16,
+      "cpu_vqc_wall_s": 37.13800096511841,
+      "gpu_vqc_wall_s": 21.62055516242981,
+      "speedup_x": 1.717717268872604
+    },
+    {
+      "problem": "ex1_alpha0.5_beta1.5",
+      "n_coefficients": 10,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 3.3306690738754696e-16,
+      "abs_diff_resRMS": 2.220446049250313e-16,
+      "abs_diff_errRMS": 5.551115123125783e-17,
+      "cpu_vqc_wall_s": 59.43881392478943,
+      "gpu_vqc_wall_s": 32.241018533706665,
+      "speedup_x": 1.8435774249082293
+    },
+    {
+      "problem": "ex1_alpha0.5_beta1.5",
+      "n_coefficients": 12,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 0.0,
+      "abs_diff_resRMS": 0.0,
+      "abs_diff_errRMS": 0.0,
+      "cpu_vqc_wall_s": 98.02225661277771,
+      "gpu_vqc_wall_s": 45.03974795341492,
+      "speedup_x": 2.176350025629876
+    }
+  ],
+  "gradient_timing_comparison": [
+    {
+      "n_qubits": 4,
+      "cpu_mean_s": 0.046571969985961914,
+      "gpu_mean_s": 0.04632981618245443,
+      "speedup_x": 1.00522673784316,
+      "abs_diff_grad_norm": 0.0
+    },
+    {
+      "n_qubits": 6,
+      "cpu_mean_s": 0.10727270444234212,
+      "gpu_mean_s": 0.06278848648071289,
+      "speedup_x": 1.7084773093757197,
+      "abs_diff_grad_norm": 2.220446049250313e-16
+    },
+    {
+      "n_qubits": 8,
+      "cpu_mean_s": 0.18097289403279623,
+      "gpu_mean_s": 0.10724131266276042,
+      "speedup_x": 1.6875296426284712,
+      "abs_diff_grad_norm": 8.881784197001252e-16
+    },
+    {
+      "n_qubits": 10,
+      "cpu_mean_s": 0.28969717025756836,
+      "gpu_mean_s": 0.1600053310394287,
+      "speedup_x": 1.8105469885011571,
+      "abs_diff_grad_norm": 4.440892098500626e-16
+    },
+    {
+      "n_qubits": 12,
+      "cpu_mean_s": 0.48592225710550946,
+      "gpu_mean_s": 0.2247457504272461,
+      "speedup_x": 2.1620976422546887,
+      "abs_diff_grad_norm": 0.0
+    },
+    {
+      "n_qubits": 14,
+      "cpu_mean_s": 0.9130746523539225,
+      "gpu_mean_s": 0.29704658190409344,
+      "speedup_x": 3.073843322825119,
+      "abs_diff_grad_norm": 1.3322676295501878e-15
+    },
+    {
+      "n_qubits": 16,
+      "cpu_mean_s": 4.4325315952301025,
+      "gpu_mean_s": 0.3986016909281413,
+      "speedup_x": 11.120202688826993,
+      "abs_diff_grad_norm": 0.0
+    }
+  ],
+  "noise": [
+    {
+      "problem": "ex2_alpha1.0_beta2.0",
+      "n_coefficients": 4,
+      "noise_config": {
+        "shots": null,
+        "noise_p": 0.0
+      },
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 8.673617379884035e-19,
+      "abs_diff_resRMS": 1.3877787807814457e-17,
+      "abs_diff_errRMS": 8.673617379884035e-17,
+      "cpu_vqc_wall_s": 10.146111488342285,
+      "gpu_vqc_wall_s": 6.6309654712677,
+      "speedup_x": 1.5301107406313432
+    },
+    {
+      "problem": "ex2_alpha1.0_beta2.0",
+      "n_coefficients": 4,
+      "noise_config": {
+        "shots": 1000,
+        "noise_p": 0.0
+      },
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 2.0490407794737826e-05,
+      "abs_diff_resRMS": 0.0001186299184635399,
+      "abs_diff_errRMS": 0.001496934699320625,
+      "cpu_vqc_wall_s": 12.117098569869995,
+      "gpu_vqc_wall_s": 9.719414949417114,
+      "speedup_x": 1.2466901179681267
+    },
+    {
+      "problem": "ex2_alpha1.0_beta2.0",
+      "n_coefficients": 4,
+      "noise_config": {
+        "shots": 10000,
+        "noise_p": 0.0
+      },
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 6.345153557497452e-05,
+      "abs_diff_resRMS": 0.0016378004683989603,
+      "abs_diff_errRMS": 0.004617831169482031,
+      "cpu_vqc_wall_s": 14.257057666778564,
+      "gpu_vqc_wall_s": 11.701392412185669,
+      "speedup_x": 1.2184069352234919
+    },
+    {
+      "problem": "ex2_alpha1.0_beta2.0",
+      "n_coefficients": 4,
+      "noise_config": {
+        "shots": null,
+        "noise_p": 0.001
+      },
+      "actual_device": "default.mixed",
+      "abs_diff_cost": 0.0,
+      "abs_diff_resRMS": 0.0,
+      "abs_diff_errRMS": 0.0,
+      "cpu_vqc_wall_s": 38.26362371444702,
+      "gpu_vqc_wall_s": 37.86159801483154,
+      "speedup_x": 1.0106182971848676
+    },
+    {
+      "problem": "ex2_alpha1.0_beta2.0",
+      "n_coefficients": 4,
+      "noise_config": {
+        "shots": null,
+        "noise_p": 0.01
+      },
+      "actual_device": "default.mixed",
+      "abs_diff_cost": 0.0,
+      "abs_diff_resRMS": 0.0,
+      "abs_diff_errRMS": 0.0,
+      "cpu_vqc_wall_s": 38.365639448165894,
+      "gpu_vqc_wall_s": 37.88833689689636,
+      "speedup_x": 1.012597611570241
+    },
+    {
+      "problem": "ex2_alpha1.0_beta2.0",
+      "n_coefficients": 4,
+      "noise_config": {
+        "shots": null,
+        "noise_p": 0.05
+      },
+      "actual_device": "default.mixed",
+      "abs_diff_cost": 0.0,
+      "abs_diff_resRMS": 0.0,
+      "abs_diff_errRMS": 0.0,
+      "cpu_vqc_wall_s": 38.424558877944946,
+      "gpu_vqc_wall_s": 37.911619663238525,
+      "speedup_x": 1.013529868131796
+    }
+  ],
+  "sweep": [
+    {
+      "problem": "ex1_alpha1.0_beta2.0",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 8.703263533037936e-20,
+      "abs_diff_resRMS": 4.228388472693467e-17,
+      "abs_diff_errRMS": 3.0230267074327077e-16,
+      "cpu_vqc_wall_s": 14.868752002716064,
+      "gpu_vqc_wall_s": 9.613886833190918,
+      "speedup_x": 1.546591119773044
+    },
+    {
+      "problem": "nonlinear_alpha1.0_beta2.0",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 6.282866886258773e-19,
+      "abs_diff_resRMS": 3.8738543622907073e-16,
+      "abs_diff_errRMS": 6.21247844834194e-17,
+      "cpu_vqc_wall_s": 14.964614152908325,
+      "gpu_vqc_wall_s": 9.58041787147522,
+      "speedup_x": 1.5620001500627687
+    },
+    {
+      "problem": "ex1_alpha0.75_beta1.75",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 6.505213034913027e-19,
+      "abs_diff_resRMS": 6.938893903907228e-18,
+      "abs_diff_errRMS": 2.8449465006019636e-16,
+      "cpu_vqc_wall_s": 14.98650074005127,
+      "gpu_vqc_wall_s": 9.603881597518921,
+      "speedup_x": 1.5604628803340206
+    },
+    {
+      "problem": "nonlinear_alpha0.75_beta1.75",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 1.3796472644878044e-17,
+      "abs_diff_resRMS": 5.082739784612045e-16,
+      "abs_diff_errRMS": 3.7730235602495554e-17,
+      "cpu_vqc_wall_s": 14.992949724197388,
+      "gpu_vqc_wall_s": 9.605261325836182,
+      "speedup_x": 1.5609101320199825
+    },
+    {
+      "problem": "ex1_alpha0.5_beta1.5",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 1.1102230246251565e-16,
+      "abs_diff_resRMS": 1.1102230246251565e-16,
+      "abs_diff_errRMS": 8.326672684688674e-17,
+      "cpu_vqc_wall_s": 14.984211206436157,
+      "gpu_vqc_wall_s": 9.642401695251465,
+      "speedup_x": 1.55399159670099
+    },
+    {
+      "problem": "nonlinear_alpha0.5_beta1.5",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 1.8214596497756474e-17,
+      "abs_diff_resRMS": 2.0122792321330962e-16,
+      "abs_diff_errRMS": 1.734723475976807e-18,
+      "cpu_vqc_wall_s": 15.009355306625366,
+      "gpu_vqc_wall_s": 9.686518430709839,
+      "speedup_x": 1.5495098072636881
+    },
+    {
+      "problem": "ex1_alpha0.25_beta1.25",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 3.3306690738754696e-16,
+      "abs_diff_resRMS": 2.220446049250313e-16,
+      "abs_diff_errRMS": 5.551115123125783e-17,
+      "cpu_vqc_wall_s": 14.945828199386597,
+      "gpu_vqc_wall_s": 9.44330644607544,
+      "speedup_x": 1.582690160986776
+    },
+    {
+      "problem": "nonlinear_alpha0.25_beta1.25",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 4.3042826247674526e-17,
+      "abs_diff_resRMS": 7.216449660063518e-16,
+      "abs_diff_errRMS": 2.42861286636753e-17,
+      "cpu_vqc_wall_s": 14.972743034362793,
+      "gpu_vqc_wall_s": 9.473070859909058,
+      "speedup_x": 1.5805585385969056
+    }
+  ],
+  "ablation_long": [
+    {
+      "problem": "ex1_alpha0.5_beta1.5",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 1.1102230246251565e-16,
+      "abs_diff_resRMS": 0.0,
+      "abs_diff_errRMS": 0.0,
+      "cpu_vqc_wall_s": 75.21912670135498,
+      "gpu_vqc_wall_s": 47.05068063735962,
+      "speedup_x": 1.5986830728571606
+    },
+    {
+      "problem": "ex2_alpha1.0_beta2.0",
+      "n_coefficients": 4,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 1.5178830414797062e-18,
+      "abs_diff_resRMS": 4.85722573273506e-17,
+      "abs_diff_errRMS": 1.6740081543176188e-16,
+      "cpu_vqc_wall_s": 50.71113848686218,
+      "gpu_vqc_wall_s": 32.5257773399353,
+      "speedup_x": 1.559106119336272
+    },
+    {
+      "problem": "nonlinear_alpha0.5_beta1.5",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 8.868773770931426e-17,
+      "abs_diff_resRMS": 1.339206523454095e-15,
+      "abs_diff_errRMS": 4.0766001685454967e-17,
+      "cpu_vqc_wall_s": 75.5819959640503,
+      "gpu_vqc_wall_s": 47.519949436187744,
+      "speedup_x": 1.590531910509411
+    },
+    {
+      "problem": "nonlinear_alpha1.0_beta2.0",
+      "n_coefficients": 5,
+      "noise_config": null,
+      "actual_device": "lightning.gpu",
+      "abs_diff_cost": 9.571472303973594e-20,
+      "abs_diff_resRMS": 6.006480035569695e-17,
+      "abs_diff_errRMS": 4.559070135301546e-17,
+      "cpu_vqc_wall_s": 75.39958214759827,
+      "gpu_vqc_wall_s": 48.81547403335571,
+      "speedup_x": 1.5445836313312777
+    }
+  ]
+}

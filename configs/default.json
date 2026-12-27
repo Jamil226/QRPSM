@@ -1,0 +1,44 @@
+{
+  "classical_adam": {
+    "steps": 200,
+    "lr": 0.05
+  },
+  "classical_lbfgsb": {
+    "maxiter": 200
+  },
+  "lambda_side": 10.0,
+  "n_grid": 13,
+  "problems": [
+    {
+      "M": 5,
+      "alpha": 0.5,
+      "beta": 1.5,
+      "kind": "ex1"
+    },
+    {
+      "alpha": 1.0,
+      "beta": 2.0,
+      "kind": "ex2"
+    },
+    {
+      "M": 5,
+      "alpha": 0.5,
+      "beta": 1.5,
+      "kind": "nonlinear"
+    },
+    {
+      "M": 5,
+      "alpha": 1.0,
+      "beta": 2.0,
+      "kind": "nonlinear"
+    }
+  ],
+  "seed": 20261227,
+  "vqc": {
+    "lr": 0.05,
+    "n_layers": 2,
+    "scale": 0.5,
+    "steps": 200
+  },
+  "x_min": 0.05
+}

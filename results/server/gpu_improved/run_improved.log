@@ -1,0 +1,51 @@
+
+===== 1. IMPROVED ABLATION (4 problems, GPU adjoint, 3-seed multistart) =====
+ex1_alpha0.5_beta1.5 (R=5): init=1.234370e+00 | VQC_imp=3.024148e-01 (resRMS=5.4992e-01, errRMS=2.7726e-01, wall=36.27s) | LBFGS_ref=3.024148e-01 (gap=8.33e-15) | baseline_VQC=5.228410e-01 (1.73x lower)
+ex2_alpha1.0_beta2.0 (R=4): init=8.407268e-03 | VQC_imp=7.788196e-04 (resRMS=2.7714e-02, errRMS=1.0017e-03, wall=11.92s) | LBFGS_ref=7.788197e-04 (gap=6.62e-11) | baseline_VQC=8.918063e-04 (1.15x lower)
+nonlinear_alpha0.5_beta1.5 (R=5): init=1.115777e-01 | VQC_imp=1.621925e-05 (resRMS=4.0273e-03, errRMS=5.9259e-04, wall=47.42s) | LBFGS_ref=1.555658e-05 (gap=6.63e-07) | baseline_VQC=1.103315e-03 (68.03x lower)
+nonlinear_alpha1.0_beta2.0 (R=5): init=3.746217e-05 | VQC_imp=7.969123e-09 (resRMS=8.9270e-05, errRMS=1.8524e-05, wall=47.93s) | LBFGS_ref=3.453297e-06 (gap=3.45e-06) | baseline_VQC=6.350912e-07 (79.69x lower)
+wrote qrpsm-server-package/gpu_improved/results/ablation_improved.json
+
+===== 2. IMPROVED (alpha, beta) SWEEP =====
+ex1_alpha1.0_beta2.0 (R=5): init=3.002121e-05 | VQC_imp=1.486034e-09 (resRMS=3.8549e-05, errRMS=5.8545e-06, wall=35.79s) | LBFGS_ref=1.314849e-06 (gap=1.31e-06) | baseline_VQC=1.054422e-06 (709.55x lower)
+nonlinear_alpha1.0_beta2.0 (R=5): init=3.746217e-05 | VQC_imp=7.969123e-09 (resRMS=8.9270e-05, errRMS=1.8524e-05, wall=44.84s) | LBFGS_ref=3.453297e-06 (gap=3.45e-06) | baseline_VQC=6.577459e-07 (82.54x lower)
+ex1_alpha0.75_beta1.75 (R=5): init=8.918617e-03 | VQC_imp=2.592038e-04 (resRMS=1.6100e-02, errRMS=8.7975e-03, wall=41.97s) | LBFGS_ref=2.592039e-04 (gap=3.61e-11) | baseline_VQC=1.155244e-03 (4.46x lower)
+nonlinear_alpha0.75_beta1.75 (R=5): init=1.298635e-02 | VQC_imp=1.598333e-06 (resRMS=1.2643e-03, errRMS=1.0570e-04, wall=48.07s) | LBFGS_ref=1.320193e-06 (gap=2.78e-07) | baseline_VQC=1.840307e-04 (115.14x lower)
+ex1_alpha0.5_beta1.5 (R=5): init=1.234370e+00 | VQC_imp=3.024148e-01 (resRMS=5.4992e-01, errRMS=2.7726e-01, wall=35.80s) | LBFGS_ref=3.024148e-01 (gap=8.33e-15) | baseline_VQC=5.228612e-01 (1.73x lower)
+nonlinear_alpha0.5_beta1.5 (R=5): init=1.115777e-01 | VQC_imp=1.621925e-05 (resRMS=4.0273e-03, errRMS=5.9259e-04, wall=46.84s) | LBFGS_ref=1.555658e-05 (gap=6.63e-07) | baseline_VQC=2.061780e-03 (127.12x lower)
+ex1_alpha0.25_beta1.25 (R=5): init=1.690161e+00 | VQC_imp=9.175130e-02 (resRMS=3.0290e-01, errRMS=1.9257e-01, wall=28.99s) | LBFGS_ref=9.175130e-02 (gap=1.25e-15) | baseline_VQC=4.013761e-01 (4.37x lower)
+nonlinear_alpha0.25_beta1.25 (R=5): init=4.156739e-02 | VQC_imp=5.682513e-06 (resRMS=2.3838e-03, errRMS=2.1841e-04, wall=47.41s) | LBFGS_ref=6.472096e-05 (gap=5.90e-05) | baseline_VQC=8.862832e-04 (155.97x lower)
+wrote qrpsm-server-package/gpu_improved/results/sweep_improved.json
+
+===== 3. IMPROVED SCALING (M=4..12) + ADJOINT TIMING (4..22) =====
+ex1_alpha0.5_beta1.5 (R=4): init=1.063138e+00 | VQC_imp=3.024148e-01 (resRMS=5.4992e-01, errRMS=2.7726e-01, wall=27.68s) | LBFGS_ref=3.024148e-01 (gap=2.22e-16) | baseline_VQC=4.802571e-01 (1.59x lower)
+ex1_alpha0.5_beta1.5 (R=6): init=1.293884e+00 | VQC_imp=3.024148e-01 (resRMS=5.4992e-01, errRMS=2.7726e-01, wall=29.91s) | LBFGS_ref=3.024148e-01 (gap=6.11e-16) | baseline_VQC=5.557209e-01 (1.84x lower)
+ex1_alpha0.5_beta1.5 (R=8): init=1.315178e+00 | VQC_imp=3.024148e-01 (resRMS=5.4992e-01, errRMS=2.7726e-01, wall=70.56s) | LBFGS_ref=3.024148e-01 (gap=5.75e-14) | baseline_VQC=5.294814e-01 (1.75x lower)
+ex1_alpha0.5_beta1.5 (R=10): init=1.316289e+00 | VQC_imp=3.024148e-01 (resRMS=5.4992e-01, errRMS=2.7726e-01, wall=88.80s) | LBFGS_ref=3.024148e-01 (gap=4.98e-14) | baseline_VQC=5.894993e-01 (1.95x lower)
+ex1_alpha0.5_beta1.5 (R=12): init=1.316327e+00 | VQC_imp=3.024149e-01 (resRMS=5.4992e-01, errRMS=2.7726e-01, wall=124.72s) | LBFGS_ref=3.024148e-01 (gap=6.07e-08) | baseline_VQC=5.469902e-01 (1.81x lower)
+  adjoint n= 4 (params= 36): mean=0.0105s
+  adjoint n= 6 (params= 54): mean=0.0139s
+  adjoint n= 8 (params= 72): mean=0.0209s
+  adjoint n=10 (params= 90): mean=0.0286s
+  adjoint n=12 (params=108): mean=0.0369s
+  adjoint n=14 (params=126): mean=0.0497s
+  adjoint n=16 (params=144): mean=0.0721s
+  adjoint n=18 (params=162): mean=0.1720s
+  adjoint n=20 (params=180): mean=0.5864s
+  adjoint n=22 (params=198): mean=3.2421s
+wrote qrpsm-server-package/gpu_improved/results/scaling_improved.json
+
+===== 4. IMPROVED NOISE STUDY (Ex2, bound=1.0, cosine Adam) =====
+  ex2 {'shots': None, 'noise_p': 0.0} [lightning.gpu]: cost=7.791737e-04 resRMS=2.7686e-02 errRMS=1.0600e-03 wall=9.94s (1.16x lower)
+qrpsm-server-package/.venv/lib/python3.12/site-packages/pennylane/devices/device_api.py:207: PennyLaneDeprecationWarning: Setting shots on device is deprecated. Please use the `set_shots` transform on the respective QNode instead.
+  warnings.warn(
+  ex2 {'shots': 1000, 'noise_p': 0.0} [lightning.gpu]: cost=2.168910e-03 resRMS=4.3908e-02 errRMS=1.9753e-02 wall=14.44s (0.43x lower)
+qrpsm-server-package/.venv/lib/python3.12/site-packages/pennylane/devices/device_api.py:207: PennyLaneDeprecationWarning: Setting shots on device is deprecated. Please use the `set_shots` transform on the respective QNode instead.
+  warnings.warn(
+  ex2 {'shots': 10000, 'noise_p': 0.0} [lightning.gpu]: cost=9.801335e-04 resRMS=3.1307e-02 errRMS=1.4972e-03 wall=17.23s (0.93x lower)
+  ex2 {'shots': None, 'noise_p': 0.001} [default.mixed]: cost=7.791560e-04 resRMS=2.7687e-02 errRMS=1.0573e-03 wall=57.01s (1.16x lower)
+  ex2 {'shots': None, 'noise_p': 0.01} [default.mixed]: cost=7.790046e-04 resRMS=2.7693e-02 errRMS=1.0341e-03 wall=57.00s (1.25x lower)
+  ex2 {'shots': None, 'noise_p': 0.05} [default.mixed]: cost=7.791964e-04 resRMS=2.7684e-02 errRMS=1.0654e-03 wall=57.07s (1.79x lower)
+wrote qrpsm-server-package/gpu_improved/results/noise_improved.json
+
+TOTAL IMPROVED GPU WALL SECONDS: 1045.2
